@@ -1,0 +1,1 @@
+Place a licensed CSV at `data/news.csv` with columns `text,label`. Document source, license, label definitions and date range before training. Dataset files are ignored by Git.
